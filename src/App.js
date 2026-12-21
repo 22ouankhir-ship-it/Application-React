@@ -2,8 +2,9 @@ import { useState } from "react";
 
 import Header from "./components/Header";
 import TaskCard from "./components/TaskCard";
-import TaskList from "./components/TaskList";
+import TaskList from "./components/TaskListe";
 import TaskForm from "./components/TaskForm";
+import TaskStats from "./components/TaskStats";
 
 function App() {
 
@@ -36,6 +37,7 @@ function App() {
       <TaskForm ajouterTache={ajouterTache} />
 
       <TaskList tasks={tasks} />
+      <TaskStats tasks={tasks}/>
 
     </div>
   );
