@@ -33,9 +33,9 @@ function App() {
     <div>
 
       <Header />
-
+       
       <TaskForm ajouterTache={ajouterTache} />
-
+       <TaskCard task={tasks}/>
       <TaskList tasks={tasks} />
       <TaskStats tasks={tasks}/>
 
